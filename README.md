@@ -1,6 +1,11 @@
 # CallAI — Système d'évaluation automatique des appels
 
+## ⚠️ IMPORTANT – DONNÉES DE DÉMONSTRATION
 
+**Les fichiers présents dans les dossiers `uploads/` sont fournis uniquement à titre d'exemple.**
+- 📁 `uploads/` : contient des fichiers de démonstration utilisés pour illustrer le processus.
+**Aucune donnée réelle, personnelle ou confidentielle n'est utilisée.** Ces fichiers sont exclusivement destinés aux tests et à la démonstration du projet.
+  
 # Présentation du projet
 - CallAI est une plateforme d’analyse intelligente des appels de centre d'appel, combinant transcription audio, diarisation et modèles LLM pour évaluer automatiquement la qualité des interactions et générer  alertes et des recommandations de coaching.
 
